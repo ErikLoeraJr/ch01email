@@ -1,10 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Context path="/ch03email">
-    <Resource name="jdbc/murach" auth="Container" 
-        driverClassName="com.mysql.jdbc.Driver" 
-        url="jdbc:mysql://localhost:3306/murach" 
-        username="root" password="admin" 
-        maxActive="100" maxIdle="30" maxWait="10000" 
-        logAbandoned="true" removeAbandoned="true" 
-        removeAbandonedTimeout="60" type="javax.sql.DataSource" />  
+<Context path="/ch02emailE">
+  <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" logAbandoned="true" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/murach" password="admin" removeAbandoned="true" removeAbandonedTimeout="60" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/murach" username="root"/>
 </Context>

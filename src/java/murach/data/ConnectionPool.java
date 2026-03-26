@@ -15,7 +15,7 @@ import javax.naming.InitialContext;
 import javax.naming.NamingException;
 /**
  *
- * @author alopezorozco
+ * @author Erik
  */
 public class ConnectionPool {
     private static ConnectionPool pool = null;

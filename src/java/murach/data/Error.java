@@ -11,7 +11,7 @@ package murach.data;
 
 /**
  *
- * @author alopezorozco
+ * @author Erik
  */
 public class Error {
     public static String descripcion;    

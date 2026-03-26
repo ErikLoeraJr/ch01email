@@ -12,7 +12,7 @@ package murach.data;
 import java.sql.*;
 /**
  *
- * @author alopezorozco
+ * @author Erik
  */
 public class DBUtil {
     public static void closeStatement(Statement s) {
